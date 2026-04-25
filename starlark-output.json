@@ -3,7 +3,7 @@
     {
       "cl_context": {
         "beacon_grpc_url": "",
-        "beacon_http_url": "http://cl-1-lighthouse-geth:4000",
+        "beacon_http_url": "http://172.16.0.13:4000",
         "beacon_service_name": "cl-1-lighthouse-geth",
         "cl_nodes_metrics_info": [
           {
@@ -13,25 +13,23 @@
             },
             "name": "cl-1-lighthouse-geth",
             "path": "/metrics",
-            "url": "cl-1-lighthouse-geth:5054"
+            "url": "172.16.0.13:5054"
           }
         ],
         "client_name": "lighthouse",
-        "enr": "enr:-Ou4QEBFnZsndoD2Q6Yg_AFJteOguV44lQPpsDz5vdF16aodVAsOWmIWC82K1MwI4Niv1E1Dt6RecCSUbR7p_lFCGfsDh2F0dG5ldHOIAAAAAAAAwACDY2djBIZjbGllbnTRikxpZ2h0aG91c2WFOC4xLjOEZXRoMpB-R8MKcAAAOP__________gmlkgnY0gmlwhKwQBAyDbmZkhH5HwwqEcXVpY4IjKYlzZWNwMjU2azGhAvA5BS4QedyzM3m7dYEf8QLxc5meZFCvBNtRw-n8fmmyiHN5bmNuZXRzAIN0Y3CCIyiDdWRwgiMo",
+        "enr": "enr:-N24QNsUlqdMuihRjTq5pewytJP8GxD4YpswFv6s2X3G7Bq-WLW-US0fy9zsnDGbOIrYEg4vrEC7kYOXODM0vK1t3PADh2F0dG5ldHOIAQAAAAAAAICGY2xpZW500YpMaWdodGhvdXNlhTguMS4zhGV0aDKQ0fBcrmAAADj__________4JpZIJ2NIJpcISsEAANhHF1aWOCIymJc2VjcDI1NmsxoQNl2pILU0iZJ11zZOJe0tEF-LAbv_c10c0_xjHKzmkFA4hzeW5jbmV0cwCDdGNwgiMog3VkcIIjKA",
         "http_port": 4000,
-        "ip_addr": "cl-1-lighthouse-geth",
-        "ip_address": "172.16.4.12",
-        "multiaddr": "/ip4/172.16.4.12/tcp/9000/p2p/16Uiu2HAmBbQFpwjpNHoArN2PnxB46oQ78S3kSXnyhrAzHKTKmh2R",
-        "peer_id": "16Uiu2HAmBbQFpwjpNHoArN2PnxB46oQ78S3kSXnyhrAzHKTKmh2R",
-        "snooper_el_engine_context": null,
+        "ip_addr": "172.16.0.13",
+        "multiaddr": "/ip4/172.16.0.13/tcp/9000/p2p/16Uiu2HAmKWaqGHeJbkTHrNr69659ztQugzhYa3YZiu9gDv396Kjp",
+        "peer_id": "16Uiu2HAmKWaqGHeJbkTHrNr69659ztQugzhYa3YZiu9gDv396Kjp",
         "snooper_enabled": false,
+        "snooper_engine_context": null,
         "supernode": false,
         "validator_keystore_files_artifact_uuid": "1-lighthouse-geth-0-127"
       },
       "cl_type": "lighthouse",
       "el_context": {
         "client_name": "geth",
-        "dns_name": "el-1-geth-lighthouse",
         "el_metrics_info": [
           {
             "config": {
@@ -40,26 +38,25 @@
             },
             "name": "el-1-geth-lighthouse",
             "path": "/debug/metrics/prometheus",
-            "url": "el-1-geth-lighthouse:9001"
+            "url": "172.16.0.11:9001"
           }
         ],
         "engine_rpc_port_num": 8551,
-        "enode": "enode://e3a539ec7d5f6d4cc764f5ec33a35a2bc001ce167689faf19b7c9bf93ebe44cda348edae2d97be8957eb6d8bd5d1c762825f08e473ae6d1baae031fd5047fe3e@172.16.4.10:30303",
-        "enr": "enr:-KO4QFBXJaDVLzEBoxShuGBo8tnRL0esOLZdvia0BZxFfdI1L4wKp3_8NnbxvXGVxJYmM7DRY-9kvnf-XkGoHhnX10-GAZ2QvyOZg2V0aMfGhKCSHtaAgmlkgnY0gmlwhKwQBAqJc2VjcDI1NmsxoQLjpTnsfV9tTMdk9ewzo1orwAHOFnaJ-vGbfJv5Pr5EzYRzbmFwwIN0Y3CCdl-DdWRwgnZf",
-        "ip_addr": "172.16.4.10",
-        "rpc_http_url": "http://el-1-geth-lighthouse:8545",
+        "enode": "enode://459e499b97b655e8acb7a698b724673c897e069ea6c77f76c8b8aab36c9e86d63d6ae84314c689e55ee0488ef925e1ea809bb157eb98f78795e786e7f30e2b04@172.16.0.11:30303",
+        "enr": "enr:-KO4QO6SVkTJDp8Ra7E7Y0KwkOYksoEd17-ZhqRmoBz-hd9RKMtuwG7UqUwKVl0lz2jQFAiuYCJPSLck9aChtAhPgVeGAZ3G0Ymdg2V0aMfGhIDjDgmAgmlkgnY0gmlwhKwQAAuJc2VjcDI1NmsxoQJFnkmbl7ZV6Ky3ppi3JGc8iX4GnqbHf3bIuKqzbJ6G1oRzbmFwwIN0Y3CCdl-DdWRwgnZf",
+        "ip_addr": "172.16.0.11",
+        "rpc_http_url": "http://172.16.0.11:8545",
         "rpc_port_num": 8545,
         "service_name": "el-1-geth-lighthouse",
         "ws_port_num": 8546,
-        "ws_url": "ws://el-1-geth-lighthouse:8546"
+        "ws_url": "ws://172.16.0.11:8546"
       },
       "el_type": "geth",
       "ethereum_metrics_exporter_context": null,
       "remote_signer_context": null,
       "remote_signer_type": "web3signer",
       "snooper_beacon_context": null,
-      "snooper_el_engine_context": null,
-      "snooper_el_rpc_context": null,
+      "snooper_engine_context": null,
       "vc_context": {
         "client_name": "lighthouse",
         "metrics_info": {
@@ -69,7 +66,7 @@
           },
           "name": "vc-1-geth-lighthouse",
           "path": "/metrics",
-          "url": "vc-1-geth-lighthouse:8080"
+          "url": "172.16.0.15:8080"
         },
         "service_name": "vc-1-geth-lighthouse"
       },
@@ -79,7 +76,7 @@
     {
       "cl_context": {
         "beacon_grpc_url": "",
-        "beacon_http_url": "http://cl-2-lighthouse-geth:4000",
+        "beacon_http_url": "http://172.16.0.14:4000",
         "beacon_service_name": "cl-2-lighthouse-geth",
         "cl_nodes_metrics_info": [
           {
@@ -89,25 +86,23 @@
             },
             "name": "cl-2-lighthouse-geth",
             "path": "/metrics",
-            "url": "cl-2-lighthouse-geth:5054"
+            "url": "172.16.0.14:5054"
           }
         ],
         "client_name": "lighthouse",
-        "enr": "enr:-Ou4QMRtPZcatRJGcxodRARFqAvbR-AgEFI7pv8rcuU2wDTXGADsR7AOKienOQPh6vrL1hggyJ7QtMc9HrcUMbQL69MDh2F0dG5ldHOIBgAAAAAAAACDY2djBIZjbGllbnTRikxpZ2h0aG91c2WFOC4xLjOEZXRoMpB-R8MKcAAAOP__________gmlkgnY0gmlwhKwQBA2DbmZkhH5HwwqEcXVpY4IjKYlzZWNwMjU2azGhA9a7i8q8C3mhVTpbQ3n6RX4GGtEUVDY6hLd6FsxGPyBoiHN5bmNuZXRzAIN0Y3CCIyiDdWRwgiMo",
+        "enr": "enr:-N24QJzMbtDuIEKsE3nPf8KVURcrbhaY0b9bRV0ZwRA-mgcFaAChzUbFU1-3Ss-UsDylavU7_c-HcBrwev0m9c_rgyADh2F0dG5ldHOIAAAAAGAAAACGY2xpZW500YpMaWdodGhvdXNlhTguMS4zhGV0aDKQ0fBcrmAAADj__________4JpZIJ2NIJpcISsEAAOhHF1aWOCIymJc2VjcDI1NmsxoQJ1Vi0K7EudQzLxj3JthUw_X0Xib0ky7Xsp9oFKEOWUoIhzeW5jbmV0cwCDdGNwgiMog3VkcIIjKA",
         "http_port": 4000,
-        "ip_addr": "cl-2-lighthouse-geth",
-        "ip_address": "172.16.4.13",
-        "multiaddr": "/ip4/172.16.4.13/tcp/9000/p2p/16Uiu2HAmT7DTuHwQNVVkEESdSEMNDtV6XhPY4qdWJAq4xPc51Pvo",
-        "peer_id": "16Uiu2HAmT7DTuHwQNVVkEESdSEMNDtV6XhPY4qdWJAq4xPc51Pvo",
-        "snooper_el_engine_context": null,
+        "ip_addr": "172.16.0.14",
+        "multiaddr": "/ip4/172.16.0.14/tcp/9000/p2p/16Uiu2HAm3KhtsKNY6KPxx4iEB3qYXmzDhHBaLZ3h2tFo73XUhL8o",
+        "peer_id": "16Uiu2HAm3KhtsKNY6KPxx4iEB3qYXmzDhHBaLZ3h2tFo73XUhL8o",
         "snooper_enabled": false,
+        "snooper_engine_context": null,
         "supernode": false,
         "validator_keystore_files_artifact_uuid": "2-lighthouse-geth-128-255"
       },
       "cl_type": "lighthouse",
       "el_context": {
         "client_name": "geth",
-        "dns_name": "el-2-geth-lighthouse",
         "el_metrics_info": [
           {
             "config": {
@@ -116,26 +111,25 @@
             },
             "name": "el-2-geth-lighthouse",
             "path": "/debug/metrics/prometheus",
-            "url": "el-2-geth-lighthouse:9001"
+            "url": "172.16.0.12:9001"
           }
         ],
         "engine_rpc_port_num": 8551,
-        "enode": "enode://db3e722cfcf83f9210c0d2bad731d158060d2da5264520c250f9c55f669012a5e7b76e42449a673c3d614924b777e7d7f542ad255aa68d0ddd11984b519fb66a@172.16.4.11:30303",
-        "enr": "enr:-KO4QAf9DIA3hJgJ6kp-ufUd-t9PpoQsjYkFA5FV7DS5CUG6Wq5F0RX9SaVvEJeabiZT1K3JvFCYHB-J3XOuOfMtlc-GAZ2Qvyt-g2V0aMfGhKCSHtaAgmlkgnY0gmlwhKwQBAuJc2VjcDI1NmsxoQLbPnIs_Pg_khDA0rrXMdFYBg0tpSZFIMJQ-cVfZpASpYRzbmFwwIN0Y3CCdl-DdWRwgnZf",
-        "ip_addr": "172.16.4.11",
-        "rpc_http_url": "http://el-2-geth-lighthouse:8545",
+        "enode": "enode://b56e1850d51b80c9c3c08c023686c8052013bdc813e0cbdd91fb68afd577c8f62a42f300a74d515ce012b77bbdbbfbf2b0300592eb8caec8d8d2b4a731c478f9@172.16.0.12:30303",
+        "enr": "enr:-KO4QL_k4myOtz9aY13GVTIFCuziUkGgovTSa7UCGxQSDku0CSz5H-INdVLeZV_zO7cZEZiggbtYt2HZf-Br_NSlWlqGAZ3G0ZGog2V0aMfGhIDjDgmAgmlkgnY0gmlwhKwQAAyJc2VjcDI1NmsxoQO1bhhQ1RuAycPAjAI2hsgFIBO9yBPgy92R-2iv1XfI9oRzbmFwwIN0Y3CCdl-DdWRwgnZf",
+        "ip_addr": "172.16.0.12",
+        "rpc_http_url": "http://172.16.0.12:8545",
         "rpc_port_num": 8545,
         "service_name": "el-2-geth-lighthouse",
         "ws_port_num": 8546,
-        "ws_url": "ws://el-2-geth-lighthouse:8546"
+        "ws_url": "ws://172.16.0.12:8546"
       },
       "el_type": "geth",
       "ethereum_metrics_exporter_context": null,
       "remote_signer_context": null,
       "remote_signer_type": "web3signer",
       "snooper_beacon_context": null,
-      "snooper_el_engine_context": null,
-      "snooper_el_rpc_context": null,
+      "snooper_engine_context": null,
       "vc_context": {
         "client_name": "lighthouse",
         "metrics_info": {
@@ -145,7 +139,7 @@
           },
           "name": "vc-2-geth-lighthouse",
           "path": "/metrics",
-          "url": "vc-2-geth-lighthouse:8080"
+          "url": "172.16.0.16:8080"
         },
         "service_name": "vc-2-geth-lighthouse"
       },
@@ -154,7 +148,7 @@
     }
   ],
   "blockscout_sc_verif_url": "http://blockscout:4000",
-  "final_genesis_timestamp": "1776249966",
+  "final_genesis_timestamp": "1777157140",
   "genesis_validators_root": "0x9c714f5515e091adccf066e945f10edc19fb6aefd132be221f7066caa17db73a",
   "grafana_info": {
     "dashboard_path": "/d/QdTOwy-nz/eth2-merge-kurtosis-module-dashboard?orgId=1",
@@ -163,83 +157,50 @@
   },
   "network_id": "66666",
   "network_params": {
-    "additional_mnemonics": [],
-    "additional_preloaded_contracts": {},
-    "aggregate_due_bps_gloas": 5000,
+    "additional_preloaded_contracts": {
+    },
     "altair_fork_epoch": 0,
-    "attestation_due_bps_gloas": 2500,
     "base_fee_update_fraction_electra": 5007716,
+    "base_fee_update_fraction_fulu": 5007716,
     "bellatrix_fork_epoch": 0,
-    "bpo_1_base_fee_update_fraction": 8346193,
-    "bpo_1_epoch": 0,
-    "bpo_1_max_blobs": 15,
-    "bpo_1_target_blobs": 10,
-    "bpo_2_base_fee_update_fraction": 11684671,
-    "bpo_2_epoch": 18446744073709551615,
-    "bpo_2_max_blobs": 21,
-    "bpo_2_target_blobs": 14,
-    "bpo_3_base_fee_update_fraction": 0,
-    "bpo_3_epoch": 18446744073709551615,
-    "bpo_3_max_blobs": 0,
-    "bpo_3_target_blobs": 0,
-    "bpo_4_base_fee_update_fraction": 0,
-    "bpo_4_epoch": 18446744073709551615,
-    "bpo_4_max_blobs": 0,
-    "bpo_4_target_blobs": 0,
-    "bpo_5_base_fee_update_fraction": 0,
-    "bpo_5_epoch": 18446744073709551615,
-    "bpo_5_max_blobs": 0,
-    "bpo_5_target_blobs": 0,
-    "builder_balance": 100,
-    "builder_count": 0,
     "capella_fork_epoch": 0,
     "churn_limit_quotient": 65536,
-    "contribution_due_bps_gloas": 5000,
     "custody_requirement": 4,
+    "data_column_sidecar_subnet_count": 128,
     "deneb_fork_epoch": 0,
     "deposit_contract_address": "0x00000000219ab540356cBB839Cbe05303d7705Fa",
     "devnet_repo": "ethpandaops",
+    "eip7732_fork_epoch": 18446744073709551615,
+    "eip7805_fork_epoch": 18446744073709551615,
     "ejection_balance": 16000000000,
     "electra_fork_epoch": 0,
     "eth1_follow_distance": 2048,
     "force_snapshot_sync": false,
-    "fulu_fork_epoch": 0,
+    "fulu_fork_epoch": 18446744073709551615,
     "gas_limit": 0,
     "genesis_delay": 20,
-    "genesis_gaslimit": 60000000,
-    "genesis_time": 0,
-    "gloas_fork_epoch": 18446744073709551615,
-    "heze_fork_epoch": 18446744073709551615,
-    "inclusion_list_submission_due_bps": 6667,
+    "genesis_gaslimit": 30000000,
     "max_blobs_per_block_electra": 9,
+    "max_blobs_per_block_fulu": 12,
     "max_payload_size": 10485760,
     "max_per_epoch_activation_churn_limit": 8,
-    "max_request_blocks_deneb": 128,
-    "min_builder_withdrawability_delay": 64,
-    "min_epochs_for_data_column_sidecars_requests": 4096,
     "min_validator_withdrawability_delay": 256,
     "network": "kurtosis",
     "network_id": "66666",
     "network_sync_base_url": "https://snapshots.ethpandaops.io/",
-    "num_validator_keys_per_node": 128,
-    "payload_attestation_due_bps": 7500,
+    "num_validator_keys_per_node": 64,
     "perfect_peerdas_enabled": false,
-    "prefunded_accounts": {},
+    "prefunded_accounts": {
+    },
     "preregistered_validator_count": 0,
     "preregistered_validator_keys_mnemonic": "giant issue aisle success illegal bike spike question tent bar rely arctic volcano long crawl hungry vocal artwork sniff fantasy very lucky have athlete",
     "preset": "mainnet",
-    "proposer_inclusion_list_cutoff_bps": 9167,
     "samples_per_slot": 8,
     "seconds_per_slot": 12,
     "shadowfork_block_height": "latest",
     "shard_committee_period": 256,
-    "slot_duration_ms": 12000,
-    "sync_message_due_bps_gloas": 2500,
     "target_blobs_per_block_electra": 6,
-    "validator_balance": 32,
-    "view_freeze_cutoff_bps": 7500,
-    "withdrawal_address": "0x8943545177806ED17B9F23F0a21ee5948eCaa776",
-    "withdrawal_type": "0x00"
+    "target_blobs_per_block_fulu": 9
   },
   "pre_funded_accounts": [
     {
