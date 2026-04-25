@@ -5,7 +5,7 @@ const { provider } = await hre.network.connect();
 
 const accounts = await provider.request({method: "eth_accounts"}) as string[]
 const from = accounts[0]
-const to = "0x0000000000000000000000000000000000000000"
+const to = "0xE25583099BA105D9ec0A67f5Ae86D90e50036425"
 
 console.log("From: ", from)
 console.log("To: ", to)
