@@ -1,0 +1,125 @@
+═══════════════════════════════════════
+Demo scenario: ITMO staking → BLY rewards
+═══════════════════════════════════════
+Network:          kurtosis
+Staking contract: 0x9fcf7d13d10dedf17d0f24c62f0cf4ed462f65b7
+Lock duration:    2m 0s
+Rewards duration: 10m 0s
+Reward rate:      1.666666666666666666 BLY/second
+Deployer:         0x8943545177806ed17b9f23f0a21ee5948ecaa776
+User1:            0xe25583099ba105d9ec0a67f5ae86d90e50036425
+User2:            0x614561d2d143621e126e87831aef287678b442b8
+
+═══════════════════════════════════════
+Balances: initial
+═══════════════════════════════════════
+User1:
+  ITMO wallet:   10000
+  BLY wallet:    0
+  Staked:        0
+  Earned:        0
+  Unlock in:     0s
+User2:
+  ITMO wallet:   10000
+  BLY wallet:    0
+  Staked:        0
+  Earned:        0
+  Unlock in:     0s
+
+═══════════════════════════════════════
+Step 1: User1 stakes 1000 ITMO, User2 stakes 3000 ITMO
+═══════════════════════════════════════
+User1 approving and staking...
+User2 approving and staking...
+
+═══════════════════════════════════════
+Balances: after stake
+═══════════════════════════════════════
+User1:
+  ITMO wallet:   9000
+  BLY wallet:    0
+  Staked:        1000
+  Earned:        79.999999999999999
+  Unlock in:     1m 12s
+User2:
+  ITMO wallet:   7000
+  BLY wallet:    0
+  Staked:        3000
+  Earned:        0
+  Unlock in:     2m 0s
+
+═══════════════════════════════════════
+Step 2: User1 tries claimReward during lock (must fail)
+═══════════════════════════════════════
+✅ Reverted as expected: Transaction reverted (user1 early claim): 0x79c5336fd3e8134978e50bb2792177c60278c19d5e8d05fbb6d125004b53462e
+
+═══════════════════════════════════════
+Step 3: Waiting 2m 5s for lock to expire...
+═══════════════════════════════════════
+  remaining: 1s
+  ✅ Lock expired
+
+═══════════════════════════════════════
+Balances: after lock expires
+═══════════════════════════════════════
+User1:
+  ITMO wallet:   9000
+  BLY wallet:    0
+  Staked:        1000
+  Earned:        134.999999999999998
+  Unlock in:     0s
+User2:
+  ITMO wallet:   7000
+  BLY wallet:    0
+  Staked:        3000
+  Earned:        164.999999999999997
+  Unlock in:     0s
+
+═══════════════════════════════════════
+Step 4: User2 does emergencyWithdraw (forfeits rewards)
+═══════════════════════════════════════
+  Before: staked=3000, earned=164.999999999999997
+  ITMO returned:  3000
+  BLY received:   0 (should be 0)
+
+═══════════════════════════════════════
+Step 5: User1 calls claimReward
+═══════════════════════════════════════
+  Earned before claim: 419.999999999999998 BLY
+  BLY received:        459.999999999999998
+
+═══════════════════════════════════════
+Step 6: User1 withdraws stake
+═══════════════════════════════════════
+  Withdrawing 1000 ITMO...
+  ITMO returned: 1000
+
+═══════════════════════════════════════
+Balances: final
+═══════════════════════════════════════
+User1:
+  ITMO wallet:   10000
+  BLY wallet:    459.999999999999998
+  Staked:        0
+  Earned:        39.999999999999999
+  Unlock in:     0s
+User2:
+  ITMO wallet:   10000
+  BLY wallet:    0
+  Staked:        0
+  Earned:        0
+  Unlock in:     0s
+
+═══════════════════════════════════════
+Summary
+═══════════════════════════════════════
+Staking contract:
+  ITMO:        0 (should be ~0)
+  BLY:         540.000000000000002
+  totalStaked: 0
+
+Final rewards received:
+  User1 (claimed honestly):   459.999999999999998 BLY
+  User2 (emergency withdraw): 0 BLY
+
+✅ Demo complete

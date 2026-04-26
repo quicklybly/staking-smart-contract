@@ -39,7 +39,11 @@ export default defineConfig({
       type: "http",
       chainType: "l1",
       url: configVariable("KURTOSIS_RPC_URL"),
-      accounts: [configVariable("KURTOSIS_PRIVATE_KEY")],
+      accounts: [
+          configVariable("KURTOSIS_PRIVATE_KEY"),
+          configVariable("KURTOSIS_USER1_KEY"),
+          configVariable("KURTOSIS_USER2_KEY"),
+      ],
     },
   },
 });
